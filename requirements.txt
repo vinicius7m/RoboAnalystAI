@@ -1,0 +1,9 @@
+pytesseract
+pdf2image
+pillow
+pdfplumber
+pandas
+regex
+opencv-python-headless
+python-dotenv
+loguru
